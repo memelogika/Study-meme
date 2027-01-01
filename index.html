@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
 <head>
@@ -276,6 +275,12 @@
                     value: "Stop di 2x Win atau 2x Loss",
                     desc: "Tutup layar setelah target atau batas rugi tercapai. Lindungi profit & mental.",
                     color: "text-rose-400"
+                },
+                {
+                    label: "CONTOH SIZING MODAL",
+                    value: "$50 → $5/Trade → TP +$2–$3",
+                    desc: "Masuk 10% per posisi (10 slot napas). Naik +40%–60% langsung TP, tutup sesi, lanjut besok.",
+                    color: "text-purple-400"
                 }
             ],
 
@@ -331,13 +336,14 @@
                     title: "Manajemen Risiko & Disiplin Sesi",
                     goal: "Bertahan hidup lebih lama dari varians pasar memecoin.",
                     points: [
-                        "Patuhi batas frekuensi harian (maks. 2x trade) dan aturan stop saat 2x win/loss tercapai.",
-                        "Disiplin jam aktif (14:00–17:00 & 19:30–22:00 WIB) dan disiplin menghindari weekend chop.",
+                        "Contoh Hitungan Kelas (Modal $50): ukuran posisi $5 per trade (10 slot napas). Target TP cepat +$2 s.d. +$3 (+40%–60% dari size), lalu tutup sesi & lanjut besok.",
+                        "Catatan biaya: target +$2–$3 di size $5 adalah bruto — di Solana tetap wajib hitung priority fee, slippage, dan DEX/aggregator fee agar net TP tidak tergerus.",
+                        "Patuhi batas frekuensi harian (maks. 2x trade), stop saat 2x win/loss, jam aktif (14:00–17:00 & 19:30–22:00 WIB), dan hindari weekend chop.",
                         "Post-trade review: wajib mencatat kesalahan psikologis & kepatuhan aturan, bukan cuma PnL."
                     ],
                     checklist: [
-                        "Apakah saat ini masih di dalam jam aktif trading?",
-                        "Apakah jatah 2x trade hari ini masih tersedia?"
+                        "Apakah ukuran posisi sudah sesuai porsi (contoh $5 dari modal $50)?",
+                        "Apakah saat ini masih di dalam jam aktif dan jatah 2x trade masih tersedia?"
                     ]
                 }
             ],
@@ -381,6 +387,19 @@
                     ],
                     correctId: "c",
                     explanation: "Averaging down pada memecoin yang kehilangan struktur dan volume mendukung hanya memperbesar kerugian pada tesis yang sudah mati. Disiplin membuang posisi salah adalah kunci bertahan hidup."
+                },
+                {
+                    id: "kasus-4",
+                    tag: "MANAJEMEN MODAL",
+                    title: "Kasus 4: Modal $50, Size $5, TP +$2–$3",
+                    scenario: "Akun $50, masuk $5 per trade. Harga naik dan profit mengambang +$2,50. Murid ragu jual karena takut terbang lebih tinggi. Apa keputusan yang sesuai aturan kelas?",
+                    options: [
+                        { id: "a", text: "Hold sampai 10x supaya balik modal lebih cepat." },
+                        { id: "b", text: "TP sekarang (atau partial besar), tutup sesi, lanjut besok." },
+                        { id: "c", text: "Tambah size jadi $15 karena momentum sedang bagus." }
+                    ],
+                    correctId: "b",
+                    explanation: "Di size $5, +$2–$3 sudah 40%–60% posisi. Kunci profit, hitung sisa fee/slippage, lalu stop untuk hari ini agar tidak terkena reversal dan overtrade."
                 }
             ],
 
@@ -625,4 +644,3 @@
     </script>
 </body>
 </html>
-```
