@@ -632,6 +632,459 @@
                 </tr>
             `).join('');
         }
+        <!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logika Meme & Teknik — Portal Kurikulum Guru</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        cyber: {
+                            bg: '#09090b',
+                            card: '#111114',
+                            border: '#27272a',
+                            accent: '#10b981',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #09090b; }
+        ::-webkit-scrollbar-thumb { background: #27272a; border-radius: 9999px; }
+        .bg-grid-pattern {
+            background-size: 28px 28px;
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        }
+        .accordion-content { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.3s ease-out; }
+        .accordion-item.open .accordion-content { grid-template-rows: 1fr; }
+        .accordion-inner { overflow: hidden; }
+        .accordion-item.open .accordion-icon { transform: rotate(180deg); }
+    </style>
+</head>
+<body class="bg-cyber-bg text-zinc-100 font-sans antialiased bg-grid-pattern min-h-screen flex flex-col selection:bg-cyber-accent selection:text-black">
+
+    <header class="sticky top-0 z-50 border-b border-cyber-border bg-cyber-bg/85 backdrop-blur-md">
+        <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5 group">
+                <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-emerald-500 to-teal-700 flex items-center justify-center shadow-lg shadow-emerald-500/20">
+                    <svg class="w-4 h-4 text-black font-bold" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                    </svg>
+                </div>
+                <div>
+                    <span class="font-mono font-bold text-sm sm:text-base tracking-tight text-white group-hover:text-emerald-400 transition-colors">LOGIKA_MEME</span>
+                    <span class="hidden sm:inline-block ml-2 text-[10px] font-mono px-1.5 py-0.5 rounded bg-zinc-800 text-emerald-400 border border-zinc-700">SOLANA EDITION</span>
+                </div>
+            </a>
+            <nav class="flex items-center gap-1 sm:gap-2">
+                <a href="#kurikulum" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-zinc-300 hover:text-white hover:bg-zinc-800/80 transition-colors">Kurikulum</a>
+                <a href="#studi-kasus" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-zinc-300 hover:text-white hover:bg-zinc-800/80 transition-colors">Studi Kasus</a>
+                <a href="#rubrik" class="hidden sm:inline-block px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-zinc-300 hover:text-white hover:bg-zinc-800/80 transition-colors">Rubrik</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-1 max-w-4xl w-full mx-auto px-4 py-8 sm:py-12 space-y-12 sm:space-y-16">
+        <section class="space-y-6">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-900 border border-cyber-border text-xs font-mono text-zinc-400">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                <span>PORTAL KURIKULUM &bull; PERAN: GURU / MENTOR</span>
+            </div>
+            <div class="space-y-3">
+                <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
+                    Logika Meme <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-300">&amp; Teknik</span>
+                </h1>
+                <p class="text-base sm:text-xl text-zinc-400 font-medium max-w-2xl">&ldquo;Logika narasi dulu, baru eksekusi teknis.&rdquo;</p>
+            </div>
+            <div class="flex flex-wrap gap-3 pt-1">
+                <a href="#kurikulum" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-semibold text-sm transition-all">Mulai Modul 1</a>
+                <a href="#studi-kasus" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-zinc-100 border border-cyber-border font-semibold text-sm transition-all">Bank Studi Kasus</a>
+            </div>
+            <div class="rounded-2xl bg-cyber-card border border-cyber-border p-5 sm:p-6 shadow-xl relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-1 h-full bg-gradient-to-b from-emerald-500 via-amber-500 to-rose-500"></div>
+                <div class="flex items-center justify-between mb-4">
+                    <h2 class="font-mono text-xs sm:text-sm font-bold uppercase tracking-wider text-emerald-400">Aturan Emas Sesi Trading</h2>
+                    <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-rose-500/10 text-rose-400 border border-rose-500/20">WAJIB PATUH</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="golden-rules-container"></div>
+            </div>
+        </section>
+
+        <section id="kurikulum" class="scroll-mt-20 space-y-5">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-cyber-border pb-4">
+                <div>
+                    <span class="font-mono text-xs text-emerald-400 uppercase tracking-wider">// KURIKULUM_INTI</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">4 Modul Pengajaran</h2>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="text-xs font-mono text-zinc-400">Progress Checklist:</span>
+                    <span id="checklist-progress" class="text-xs font-mono font-bold px-2.5 py-1 rounded-lg bg-zinc-900 border border-cyber-border text-emerald-400">0/0</span>
+                </div>
+            </div>
+            <div id="modules-container" class="space-y-4"></div>
+        </section>
+
+        <section id="studi-kasus" class="scroll-mt-20 space-y-5">
+            <div class="border-b border-cyber-border pb-4">
+                <span class="font-mono text-xs text-emerald-400 uppercase tracking-wider">// SIMULASI_KEPUTUSAN</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Bank Studi Kasus</h2>
+                <p class="text-sm text-zinc-400 mt-1">Pilih satu jawaban pada tiap kasus untuk membuka koreksi dan alasan logika dari Guru.</p>
+            </div>
+            <div id="cases-container" class="space-y-6"></div>
+        </section>
+
+        <section id="rubrik" class="scroll-mt-20 space-y-10">
+            <div class="space-y-5">
+                <div class="border-b border-cyber-border pb-4">
+                    <span class="font-mono text-xs text-emerald-400 uppercase tracking-wider">// FORMAT_KELAS</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Alur Sesi 15 Menit</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3" id="timeline-container"></div>
+            </div>
+            <div class="space-y-4">
+                <div>
+                    <h3 class="text-xl font-bold text-white">Rubrik Penilaian Murid</h3>
+                    <p class="text-sm text-zinc-400">Standar cepat evaluasi Guru di akhir setiap sesi.</p>
+                </div>
+                <div class="rounded-2xl border border-cyber-border bg-cyber-card overflow-hidden">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="border-b border-cyber-border bg-zinc-900/80 font-mono text-xs uppercase tracking-wider text-zinc-400">
+                                    <th class="p-4">Aspek</th>
+                                    <th class="p-4 text-emerald-400">Lulus ✓</th>
+                                    <th class="p-4 text-rose-400">Perlu Diperbaiki ✗</th>
+                                </tr>
+                            </thead>
+                            <tbody id="rubric-container" class="divide-y divide-cyber-border text-sm"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-cyber-border bg-zinc-950/60 mt-12">
+        <div class="max-w-4xl mx-auto px-4 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+            <div class="text-xs text-zinc-500 font-mono">&copy; 2027 <span class="text-zinc-300 font-semibold">Logika Meme &amp; Teknik</span> &bull; Modul Guru Solana</div>
+            <div class="inline-flex items-center gap-2 text-[11px] font-mono text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-3 py-1 rounded-full">
+                <span>⚡</span><span>GitHub Pages &amp; Vercel Ready</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const APP_DATA = {
+            goldenRules: [
+                { label: "WAKTU HINDARI", value: "No Weekend Chop", desc: "Jangan memaksakan transaksi saat likuiditas akhir pekan tipis & rawan manipulasi.", color: "text-amber-400" },
+                { label: "JAM AKTIF (WIB)", value: "14:00–17:00 & 19:30–22:00", desc: "Hanya eksekusi pada jendela volume aktif agar struktur harga terbaca jelas.", color: "text-emerald-400" },
+                { label: "BATAS FREKUENSI", value: "Maks. 2x Trade / Hari", desc: "Maksimal 2x beli & 2x jual. Fokus pada kualitas setup, bukan jumlah klik.", color: "text-sky-400" },
+                { label: "ATURAN STOP WAJIB", value: "Stop di 2x Win atau 2x Loss", desc: "Tutup layar setelah target atau batas rugi tercapai. Lindungi profit & mental.", color: "text-rose-400" },
+                { label: "CONTOH SIZING MODAL", value: "$50 → $5/Trade → TP +$2–$3", desc: "Masuk 10% per posisi (10 slot napas). Naik +40%–60% langsung TP, tutup sesi, lanjut besok.", color: "text-purple-400" }
+            ],
+            modules: [
+                {
+                    id: "modul-1", number: "01", title: "Logika Meme & Psikologi Kerumunan",
+                    goal: "Membedakan meme yang punya attention engine dengan bait sesaat.",
+                    points: [
+                        "Anatomi narasi: timing, keaslian kultur, dan kemudahan diulang tanpa penjelasan panjang.",
+                        "Exit liquidity awareness: siapa yang beli di awal, siapa yang masuk di tengah, dan di mana titik kelelahan hype.",
+                        "Jebakan FOMO: memisahkan conviction berbasis data dari rasa takut ketinggalan."
+                    ],
+                    checklist: [
+                        "Apakah narasi meme ini bisa dipahami dalam 3 detik?",
+                        "Apakah saya masuk karena tesis jelas, bukan karena candle hijau?"
+                    ]
+                },
+                {
+                    id: "modul-2", number: "02", title: "Anatomi On-Chain & Likuiditas Solana",
+                    goal: "Membaca kondisi pasar secara objektif sebelum menyentuh tombol beli.",
+                    points: [
+                        "Kedalaman likuiditas vs market cap (apakah slippage langsung membunuh entry?).",
+                        "Liquidity burn (LP burn): mengunci dasar pool agar tidak ditarik paksa, tapi BUKAN jaminan anti-dump dari holder besar atau jatuhnya harga karena jual habis.",
+                        "Mint & freeze authority: pastikan mint authority sudah di-revoke agar supply tidak bisa ditambah sepihak, dan cek freeze authority agar saldo tidak bisa dikunci saat mau exit.",
+                        "Distribusi holder & konsentrasi wallet awal + membedakan organic volume dengan wash/bot churn."
+                    ],
+                    checklist: [
+                        "Apakah LP burn / lock terverifikasi, dan saya sadar holder besar masih bisa me-rug chart?",
+                        "Apakah mint authority & freeze authority sudah aman (di-revoke)?"
+                    ]
+                },
+                {
+                    id: "modul-3", number: "03", title: "Teknik Eksekusi & Struktur Entry/Exit",
+                    goal: "Punya alasan yang terukur sebelum masuk dan keluar dari posisi.",
+                    points: [
+                        "Entry berbasis konfirmasi struktur (bukan mengejar candle hijau tunggal di pucuk).",
+                        "Manajemen partial take profit & invalidation level yang jelas sebelum klik beli.",
+                        "Mengunci friction biaya: kalkulasi DEX/aggregator, priority fee, dan batas slippage."
+                    ],
+                    checklist: [
+                        "Sudah menentukan titik batal (invalidation) sebelum entry?",
+                        "Biaya priority fee dan slippage sudah sesuai dengan ukuran posisi?"
+                    ]
+                },
+                {
+                    id: "modul-4", number: "04", title: "Manajemen Risiko & Disiplin Sesi",
+                    goal: "Bertahan hidup lebih lama dari varians pasar memecoin.",
+                    points: [
+                        "Contoh Hitungan Kelas (Modal $50): ukuran posisi $5 per trade (10 slot napas). Target TP cepat +$2 s.d. +$3 (+40%–60% dari size), lalu tutup sesi & lanjut besok.",
+                        "Catatan biaya: target +$2–$3 di size $5 adalah bruto — di Solana tetap wajib hitung priority fee, slippage, dan DEX/aggregator fee agar net TP tidak tergerus.",
+                        "Patuhi batas frekuensi harian (maks. 2x trade), stop saat 2x win/loss, jam aktif (14:00–17:00 & 19:30–22:00 WIB), dan hindari weekend chop.",
+                        "Post-trade review: wajib mencatat kesalahan psikologis & kepatuhan aturan, bukan cuma PnL."
+                    ],
+                    checklist: [
+                        "Apakah ukuran posisi sudah sesuai porsi (contoh $5 dari modal $50)?",
+                        "Apakah saat ini masih di dalam jam aktif dan jatah 2x trade masih tersedia?"
+                    ]
+                }
+            ],
+            cases: [
+                {
+                    id: "kasus-1", tag: "NARASI VS LIKUIDITAS", title: "Kasus 1: Hype Tinggi, Likuiditas Tipis",
+                    scenario: "Sebuah token baru naik 4x dalam 10 menit. Feed media sosial sangat ramai dan semua orang berteriak 'to the moon'. Namun saat dicek, likuiditasnya sangat tipis dibanding market cap.",
+                    options: [
+                        { id: "a", text: "Langsung market buy penuh agar tidak ketinggalan momentum." },
+                        { id: "b", text: "Lewati atau tunggu koreksi & konfirmasi likuiditas yang sehat." },
+                        { id: "c", text: "Pinjam modal tambahan untuk masuk lebih awal sebelum viral." }
+                    ],
+                    correctId: "b",
+                    explanation: "Risiko terbesar saat market buy di likuiditas tipis adalah slippage ekstrem saat masuk dan tidak adanya pembeli saat ingin keluar. Anda berisiko menjadi exit liquidity bagi wallet awal."
+                },
+                {
+                    id: "kasus-2", tag: "DISIPLIN SESI", title: "Kasus 2: Setup 'Sempurna' Setelah Batas Harian",
+                    scenario: "Hari ini Anda sudah terkena 2x stop loss (atau sudah 2x win). Tiba-tiba di layar muncul setup baru yang terlihat 'sangat sempurna' dan ramai dibicarakan.",
+                    options: [
+                        { id: "a", text: "Tutup chart dan patuhi aturan stop wajib untuk sesi hari ini." },
+                        { id: "b", text: "Masuk sekali lagi dengan ukuran 2x lipat untuk menutup kerugian / menambah profit." },
+                        { id: "c", text: "Tetap beli sedikit saja agar tidak menyesal kalau tokennya naik." }
+                    ],
+                    correctId: "a",
+                    explanation: "Aturan emas dibuat justru untuk melindungi Anda saat emosi sedang tinggi (baik euforia setelah menang maupun dendam setelah kalah). Satu pelanggaran kecil merusak konsistensi jangka panjang."
+                },
+                {
+                    id: "kasus-3", tag: "INVALIDASI & RISIKO", title: "Kasus 3: Tembus Batas Bawah Akumulasi",
+                    scenario: "Harga token yang Anda pegang menembus batas bawah area akumulasi disertai lonjakan volume jual yang tinggi.",
+                    options: [
+                        { id: "a", text: "Averaging down (tambah beli) terus karena harga sudah 'terlalu murah'." },
+                        { id: "b", text: "Tutup aplikasi dan berharap besok harga kembali hijau sendiri." },
+                        { id: "c", text: "Eksekusi rencana keluar (cut loss) karena tesis sudah batal." }
+                    ],
+                    correctId: "c",
+                    explanation: "Averaging down pada memecoin yang kehilangan struktur dan volume mendukung hanya memperbesar kerugian pada tesis yang sudah mati. Disiplin membuang posisi salah adalah kunci bertahan hidup."
+                },
+                {
+                    id: "kasus-4", tag: "MANAJEMEN MODAL", title: "Kasus 4: Modal $50, Size $5, TP +$2–$3",
+                    scenario: "Akun $50, masuk $5 per trade. Harga naik dan profit mengambang +$2,50. Murid ragu jual karena takut terbang lebih tinggi. Apa keputusan yang sesuai aturan kelas?",
+                    options: [
+                        { id: "a", text: "Hold sampai 10x supaya balik modal lebih cepat." },
+                        { id: "b", text: "TP sekarang (atau partial besar), tutup sesi, lanjut besok." },
+                        { id: "c", text: "Tambah size jadi $15 karena momentum sedang bagus." }
+                    ],
+                    correctId: "b",
+                    explanation: "Di size $5, +$2–$3 sudah 40%–60% posisi. Kunci profit, hitung sisa fee/slippage, lalu stop untuk hari ini agar tidak terkena reversal dan overtrade."
+                },
+                {
+                    id: "kasus-5", tag: "LIQUIDITY BURN", title: "Kasus 5: LP 100% Burned Tapi Chart Tetap Rontok",
+                    scenario: "Sebuah token Solana menampilkan status LP 100% burned. Murid mengira token ini 'anti-rug' dan langsung all-in. 5 menit kemudian harga jatuh 85% tanpa penarikan LP.",
+                    options: [
+                        { id: "a", text: "LP burn tidak mencegah dump dari wallet besar/insider maupun tekanan jual ekstrem ke pool." },
+                        { id: "b", text: "LP burn otomatis mengunci harga lantai agar tidak pernah turun di bawah entry." },
+                        { id: "c", text: "Artinya DEX mengalami bug dan harus segera di-averaging down." }
+                    ],
+                    correctId: "a",
+                    explanation: "LP burn hanya mengurangi risiko penarikan likuiditas sepihak dari pool. Jika dev/insider atau whale melepas supply ke pool, harga tetap bisa hancur."
+                },
+                {
+                    id: "kasus-6", tag: "MINT & FREEZE AUTHORITY", title: "Kasus 6: Supply Bertambah Mendadak & Tidak Bisa Jual",
+                    scenario: "Saat memeriksa kontrak token baru, mint authority masih aktif dan freeze authority belum di-revoke. Narasinya sedang viral di X.",
+                    options: [
+                        { id: "a", text: "Masuk pakai size besar karena narasi lebih penting dari otoritas kontrak." },
+                        { id: "b", text: "Skip / hindari — risiko dilusi supply mendadak dan potensi freeze wallet terlalu besar." },
+                        { id: "c", text: "Beli dulu, baru cek otoritas kontrak setelah profit." }
+                    ],
+                    correctId: "b",
+                    explanation: "Mint authority aktif membuka peluang penambahan supply tanpa izin pasar, sedangkan freeze authority aktif berisiko membekukan posisi saat exit. Disiplin cek sebelum klik."
+                }
+            ],
+            timeline: [
+                { step: "01", title: "Briefing", time: "3 Menit", desc: "Tentukan 1 hipotesis narasi dan 1 syarat batal (invalidation) sebelum buka chart." },
+                { step: "02", title: "Bedah Kasus", time: "5 Menit", desc: "Bandingkan 1 contoh struktur/likuiditas sehat dengan 1 contoh jebakan." },
+                { step: "03", title: "Simulasi", time: "5 Menit", desc: "Murid wajib menentukan size, titik entry, dan stop loss sebelum hasil dibuka." },
+                { step: "04", title: "Evaluasi Guru", time: "2 Menit", desc: "Koreksi bias emosi murid, cek kepatuhan aturan emas, lalu tutup sesi." }
+            ],
+            rubric: [
+                { aspect: "Tesis", pass: "Menyebutkan pemicu narasi & batas batal (invalidation) yang jelas.", fail: "Cuma bilang 'kayaknya bakal naik' atau ikut-ikutan keramaian." },
+                { aspect: "Risiko", pass: "Menentukan ukuran posisi & batas rugi sebelum menekan tombol beli.", fail: "Baru memikirkan cara keluar setelah posisi sudah merah dalam." },
+                { aspect: "Emosi", pass: "Menerima kondisi no-trade saat pasar atau sesi tidak sesuai aturan.", fail: "Mengejar balik kerugian (revenge entry) di luar batas harian." }
+            ]
+        };
+
+        const quizAnswers = {};
+        const checkedItems = new Set();
+        let totalChecklistCount = 0;
+
+        function renderGoldenRules() {
+            document.getElementById('golden-rules-container').innerHTML = APP_DATA.goldenRules.map(rule => `
+                <div class="p-3.5 rounded-xl bg-zinc-900/70 border border-zinc-800/90">
+                    <div class="font-mono text-[10px] tracking-wider text-zinc-500 uppercase">${rule.label}</div>
+                    <div class="font-mono text-sm sm:text-base font-bold ${rule.color} mt-0.5">${rule.value}</div>
+                    <p class="text-xs text-zinc-400 mt-1 leading-relaxed">${rule.desc}</p>
+                </div>
+            `).join('');
+        }
+
+        function renderModules() {
+            const container = document.getElementById('modules-container');
+            totalChecklistCount = 0;
+            container.innerHTML = APP_DATA.modules.map((mod, index) => {
+                const isFirst = index === 0;
+                const checklistHTML = mod.checklist.map((item, cIdx) => {
+                    const checkId = `${mod.id}-check-${cIdx}`;
+                    totalChecklistCount++;
+                    return `
+                        <label for="${checkId}" class="flex items-start gap-3 p-2.5 rounded-lg bg-zinc-900/60 border border-zinc-800/80 hover:border-emerald-500/40 cursor-pointer select-none">
+                            <input type="checkbox" id="${checkId}" data-check-id="${checkId}" class="mt-0.5 w-4 h-4 accent-emerald-500 rounded cursor-pointer checklist-input">
+                            <span class="text-xs sm:text-sm text-zinc-300 leading-snug">${item}</span>
+                        </label>
+                    `;
+                }).join('');
+
+                return `
+                    <div class="accordion-item rounded-2xl bg-cyber-card border border-cyber-border overflow-hidden ${isFirst ? 'open border-zinc-700' : ''}">
+                        <button type="button" class="accordion-trigger w-full p-4 sm:p-5 flex items-center justify-between gap-4 text-left hover:bg-zinc-900/40">
+                            <div class="flex items-center gap-3 sm:gap-4">
+                                <span class="font-mono text-xs sm:text-sm font-bold px-2.5 py-1.5 rounded-lg bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">${mod.number}</span>
+                                <div>
+                                    <h3 class="text-sm sm:text-base font-bold text-white">${mod.title}</h3>
+                                    <p class="text-xs text-zinc-400 mt-0.5 hidden sm:block">${mod.goal}</p>
+                                </div>
+                            </div>
+                            <svg class="accordion-icon w-5 h-5 text-zinc-400 shrink-0 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </button>
+                        <div class="accordion-content">
+                            <div class="accordion-inner">
+                                <div class="px-4 sm:px-5 pb-5 pt-2 border-t border-cyber-border/70 space-y-4">
+                                    <ul class="space-y-2">
+                                        ${mod.points.map(pt => `<li class="flex items-start gap-2.5 text-sm text-zinc-300"><span class="text-emerald-400 font-mono text-xs mt-1">&gt;</span><span>${pt}</span></li>`).join('')}
+                                    </ul>
+                                    <div class="space-y-2">${checklistHTML}</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            updateProgressBadge();
+            document.querySelectorAll('.accordion-trigger').forEach(btn => btn.addEventListener('click', () => btn.closest('.accordion-item').classList.toggle('open')));
+            document.querySelectorAll('.checklist-input').forEach(cb => cb.addEventListener('change', e => {
+                const id = e.target.getAttribute('data-check-id');
+                e.target.checked ? checkedItems.add(id) : checkedItems.delete(id);
+                updateProgressBadge();
+            }));
+        }
+
+        function updateProgressBadge() {
+            const badge = document.getElementById('checklist-progress');
+            if (badge) badge.textContent = `${checkedItems.size}/${totalChecklistCount} Siap`;
+        }
+
+        function renderCases() {
+            document.getElementById('cases-container').innerHTML = APP_DATA.cases.map(c => {
+                const selected = quizAnswers[c.id];
+                const isAnswered = Boolean(selected);
+                const isCorrect = selected === c.correctId;
+
+                const optionsHTML = c.options.map(opt => {
+                    let btnClass = "bg-zinc-900/70 border-zinc-800 text-zinc-300 hover:border-zinc-600";
+                    if (isAnswered) {
+                        if (opt.id === c.correctId) btnClass = "bg-emerald-500/15 border-emerald-500/60 text-emerald-300";
+                        else if (opt.id === selected) btnClass = "bg-rose-500/15 border-rose-500/60 text-rose-300";
+                        else btnClass = "bg-zinc-900/40 border-zinc-800/50 text-zinc-500";
+                    }
+                    return `<button type="button" data-case-id="${c.id}" data-option-id="${opt.id}" class="quiz-option w-full p-3.5 rounded-xl border text-left text-xs sm:text-sm flex items-start gap-3 ${btnClass}"><span class="font-mono font-bold uppercase text-xs mt-0.5 shrink-0">${opt.id}.</span><span>${opt.text}</span></button>`;
+                }).join('');
+
+                const feedbackHTML = isAnswered ? `
+                    <div class="mt-4 p-4 rounded-xl border ${isCorrect ? 'bg-emerald-500/10 border-emerald-500/30' : 'bg-rose-500/10 border-rose-500/30'}">
+                        <div class="font-mono text-xs font-bold ${isCorrect ? 'text-emerald-400' : 'text-rose-400'} mb-1">${isCorrect ? '✓ JAWABAN TEPAT' : '✗ KURANG DISIPLIN'}</div>
+                        <p class="text-xs sm:text-sm text-zinc-200"><strong class="text-white">Logika Guru:</strong> ${c.explanation}</p>
+                    </div>
+                ` : '';
+
+                return `
+                    <div class="rounded-2xl bg-cyber-card border border-cyber-border p-5 sm:p-6 space-y-4">
+                        <div class="space-y-2">
+                            <span class="inline-block font-mono text-[10px] font-bold tracking-wider px-2 py-0.5 rounded bg-zinc-800 text-emerald-400 border border-zinc-700">${c.tag}</span>
+                            <h3 class="text-base sm:text-lg font-bold text-white">${c.title}</h3>
+                            <p class="text-sm text-zinc-400 leading-relaxed">${c.scenario}</p>
+                        </div>
+                        <div class="space-y-2.5">${optionsHTML}</div>
+                        ${feedbackHTML}
+                    </div>
+                `;
+            }).join('');
+
+            document.querySelectorAll('.quiz-option').forEach(btn => btn.addEventListener('click', () => {
+                quizAnswers[btn.getAttribute('data-case-id')] = btn.getAttribute('data-option-id');
+                renderCases();
+            }));
+        }
+
+        function renderTimeline() {
+            document.getElementById('timeline-container').innerHTML = APP_DATA.timeline.map(item => `
+                <div class="p-4 rounded-2xl bg-cyber-card border border-cyber-border flex flex-col justify-between gap-3">
+                    <div class="flex items-center justify-between">
+                        <span class="font-mono text-xs font-bold text-emerald-400">STEP ${item.step}</span>
+                        <span class="font-mono text-[10px] px-2 py-0.5 rounded-full bg-zinc-900 border border-zinc-800 text-zinc-300">${item.time}</span>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-white text-sm sm:text-base">${item.title}</h4>
+                        <p class="text-xs text-zinc-400 mt-1">${item.desc}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderRubric() {
+            document.getElementById('rubric-container').innerHTML = APP_DATA.rubric.map(r => `
+                <tr class="hover:bg-zinc-900/40">
+                    <td class="p-4 font-mono font-bold text-white whitespace-nowrap align-top">${r.aspect}</td>
+                    <td class="p-4 text-zinc-300 align-top">${r.pass}</td>
+                    <td class="p-4 text-zinc-400 align-top">${r.fail}</td>
+                </tr>
+            `).join('');
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            renderGoldenRules();
+            renderModules();
+            renderCases();
+            renderTimeline();
+            renderRubric();
+        });
+    </script>
+</body>
+</html>
+
 
         // Inisialisasi saat halaman dimuat
         document.addEventListener('DOMContentLoaded', () => {
